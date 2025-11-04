@@ -1,0 +1,8 @@
+Video URL:
+https://adicdc52.github.io/player/?list=https://raw.githubusercontent.com/adicdc52/fe1e0449dd4aa8af/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://adicdc52.github.io/player/?list=https://raw.githubusercontent.com/adicdc52/fe1e0449dd4aa8af/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/fVP4FHqX/Toonworld4all-Pokemon-S20-E21-720p-x264-WEB-DL-Multi-Audio-ESub-thumbnail.jpg
